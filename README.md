@@ -1,57 +1,40 @@
 # 💙 MIKU × TETO DASH ❤️
 
-¡Bienvenido al repositorio oficial de nuestro texture pack!
+Texture pack gratuito de Hatsune Miku y Kasane Teto para Geometry Dash.
 
-Texture pack gratuito inspirado en Hatsune Miku y Kasane Teto para Geometry Dash.
+## 🎮 Alpha 1.7.3
 
-## 🎮 Versión actual: Alpha 1.7.3
-
-- Menús personalizados.
+- Menús e iconos personalizados.
 - Más de 35 ilustraciones.
-- Iconos personalizados.
-- Fuentes exclusivas del pack.
-- Música de menú.
-- Sonido de muerte personalizado.
+- Fuentes personalizadas.
+- Música de menú y efectos de sonido.
 - Compatibilidad con Geode y Texture Loader.
 
-## 📥 Descarga oficial
+## 📥 Descarga y tutorial
 
-[Descargar texture pack y ver tutorial](https://starlit-stroopwafel-26836f.netlify.app/)
+[🌐 Página oficial del proyecto](https://starlit-stroopwafel-26836f.netlify.app/)
 
-## 📺 Canales de YouTube
+## 📺 YouTube
 
-- [Canal principal](https://www.youtube.com/@nexuxbloxd)
+- [@nexuxbloxd](https://www.youtube.com/@nexuxbloxd)
 - [MIKU × TETO DASH Official](https://www.youtube.com/@MIKU_x_TETO_DASH_Official)
 
-## 🚀 Próximas actualizaciones
+## 🚀 Futuras actualizaciones
 
-- [x] Alpha 1.7.3
-- [] Alpha 1.8
-- [] Alpha 1.9
-- [] Alpha 2.0
+| Versión | Estado |
+|---|---|
+| Alpha 1.7.3 | 🟢 Disponible |
+| Alpha 1.8 | 🟡 Planeada |
+| Alpha 1.9 | 🔴 Pendiente |
+| Alpha 2.0 | 🔒 Próximamente |
 
-## 🛠️ Créditos
+## 🛠️ Equipo de desarrollo
 
-Creador y diseñador: **NexuxBloxD**
+- **NexuxBloxD:** Creador y director del proyecto.
+- **ChatGPT:** Asistencia técnica y desarrollo.
 
-Desarrollo asistido por ChatGPT.
+## ⚠️ Aviso
 
 Proyecto gratuito de fans, no afiliado a RobTop ni a los propietarios de los personajes. Las ilustraciones pertenecen a sus respectivos autores.
 
-¡Gracias por apoyar el proyecto!
-## Hi there 👋
-
-<!--
-**MIKU-TETO-DASH/MIKU-TETO-DASH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**¡Gracias por formar parte de MIKU × TETO DASH!**
